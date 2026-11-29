@@ -1,0 +1,8 @@
+{
+    "Suspense": {
+        "sounds": ["health-link:suspense"]
+    },
+    "Show": {
+        "sounds": ["health-link:show"]
+    }
+}
